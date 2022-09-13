@@ -1,0 +1,9 @@
+# Welcome to the OT301-python wiki!
+
+Aqui pondremos el cronograma y demás contenidos que vayamos generando en la aceleración.
+
+![image](https://user-images.githubusercontent.com/2921066/190002767-a8783d42-b30e-4ef0-8911-7c28ac9590fc.png)
+
+
+## Reunión de Motores en Marcha del 13/09/2022
+https://vimeo.com/749325644/64ae82e750
