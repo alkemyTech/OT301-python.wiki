@@ -1,0 +1,1 @@
+Acá desarrollaremos las convenciones acordadas para el proyecto.
