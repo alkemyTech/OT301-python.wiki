@@ -7,3 +7,6 @@ Aqui pondremos el cronograma y demás contenidos que vayamos generando en la ace
 
 ## Reunión de Motores en Marcha del 13/09/2022
 https://vimeo.com/749325644/64ae82e750
+
+## Planning Sprint 1 del 14/09/2022
+https://vimeo.com/749750646/0974a54f2c
