@@ -10,3 +10,6 @@ https://vimeo.com/749325644/64ae82e750
 
 ## Planning Sprint 1 del 14/09/2022
 https://vimeo.com/749750646/0974a54f2c
+
+## Daily scrum del 15/09/2022
+https://vimeo.com/750008704/9fff5c690b
