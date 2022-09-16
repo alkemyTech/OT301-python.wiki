@@ -9,3 +9,11 @@ EJ: universidad de Flores que pertence al grupo A seria GAUFlores
     Universidad Nacional de Río Cuarto del grupo F sería GFUNRioCuarto
 
 # **Convención para nombrar carpetas**
+
+OT301-python
+  |-airflow
+  |   |-dags
+  |   |-include
+  |-bigdata
+      |-datasets
+      |-libs
