@@ -10,10 +10,10 @@ EJ: universidad de Flores que pertence al grupo A seria GAUFlores
 
 # **Convención para nombrar carpetas**
 
-OT301-python
-  |-airflow
-  |   |-dags
-  |   |-include
-  |-bigdata
-      |-datasets
-      |-libs
+OT301-python.
+  |-airflow.
+  |   |-dags.
+  |   |-include.
+  |-bigdata.
+      |-datasets.
+      |-libs.
