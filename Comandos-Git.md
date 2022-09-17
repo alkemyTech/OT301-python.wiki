@@ -11,5 +11,6 @@ $ git config --global user.email mail_usuario
 Opcion 1
 - git branch OTXXX-XX --> crea la rama
 - git checkout OTXXX-XX --> cambio de rama
+
 Opcion 2
 - git checkout -b OTXXX-XX --> se para en la rama, si no existe la crea
