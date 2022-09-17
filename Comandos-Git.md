@@ -1,16 +1,34 @@
-Corregir para que todos estemos mejor orientados a la hora de trabajar con esta herramienta
+Corregir para que todos estemos mejor orientados a la hora de trabajar con esta herramienta.
+Respetar el Formato, o ver bien como queda, porque el Wiki no es muy amigable para eso.
 
 # Primer Pull del Proyecto y configurar el usuario
 En la carpeta donde se desea guardar
-- $ git init --> no se si es tan necesario
-- $ git clone https://github.com/alkemyTech/OT301-python
-- $ git config --global user.name nombre_usuario
-- $ git config --global user.email mail_usuario
+* $ git init --> no se si es tan necesario
+* $ git clone https://github.com/alkemyTech/OT301-python
+* $ git config --global user.name nombre_usuario
+* $ git config --global user.email mail_usuario
 
 # Crear nueva rama
-Opcion 1
-- $ git branch OTXXX-XX --> crea la rama
-- $ git checkout OTXXX-XX --> cambio de rama
+###Opcion 1
+* $ git branch OTXXX-XX --> crea la rama
+* $ git checkout OTXXX-XX --> cambio de rama
 
-Opcion 2
-- $ git checkout -b OTXXX-XX --> se para en la rama, si no existe la crea
+###Opcion 2
+* $ git checkout -b OTXXX-XX --> se para en la rama, si no existe la crea
+
+# Realizar una entrega del trabajo
+NO ESTOY TAN SEGURO SI DEBE SER ASI, PERO LO DEJO ACA PARA DEBATIRLO ENTRE TODOS
+### 1. Pasar archivo de Working Directory a Staying Area
+* $ git add -p --> RECOMENDADO EN LOS VIDEOS presenta los cambios y permite agregar lo que quiero
+* $ git add nombre_archivo_1 nombre_archivo_2 --> pasa cambios de archivos nombrados
+* $ git add -A --> pasa cambios de todo
+* $ git add . --> pasa cambios de todo desde la carpeta en la que estamos parados para adentro
+
+### 2. Pasar archivo de Staying Area al Repositorio Local
+* $ git commit -m "mensaje del commit"
+
+### 3. Pasar archivo de Repositorio Local al Repositorio Local
+* $ git push origin OTXXX-XX
+
+### 4. Realizar Pull Request desde GitHub
+Nunca hice ninguno de estos, en estos días vemos como se hace y lo actualizamos
