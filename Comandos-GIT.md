@@ -39,6 +39,9 @@ Por lo que estuve viendo CREO QUE se hace asi:
 
 La rama "base" es main
 
-la rama "compare" es la que queremos mergear con la rama principal
+La rama "compare" es la que queremos mergear con la rama principal
 
 Se escribe la descripción deseada (con Fernando quedamos en poner el enunciado del ejercicio)
+
+### 5. Volver a "main" (Rama Principal)??
+Esto no estoy seguro, si alguno la tiene clara que comente, si no el lunes lo hablamos con Fernando el lunes
