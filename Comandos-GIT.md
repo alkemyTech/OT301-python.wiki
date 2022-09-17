@@ -35,4 +35,10 @@ Nota: a mi tiró un error en la autentificación, encontré la solución en este
 https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed-please-use-a-personal
 
 ### 4. Realizar Pull Request desde GitHub
-Nunca hice ninguno de estos, en estos días vemos como se hace y lo actualizamos
+Por lo que estuve viendo CREO QUE se hace asi:
+
+La rama "base" es main
+
+la rama "compare" es la que queremos mergear con la rama principal
+
+Se escribe la descripción deseada (con Fernando quedamos en poner el enunciado del ejercicio)
