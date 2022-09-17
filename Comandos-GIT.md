@@ -30,5 +30,9 @@ NO ESTOY TAN SEGURO SI DEBE SER ASI, PERO LO DEJO ACA PARA DEBATIRLO ENTRE TODOS
 ### 3. Pasar archivo de Repositorio Local al Repositorio Local
 * $ git push origin OTXXX-XX
 
+Nota: a mi tiró un error en la autentificación, encontré la solución en este link:
+
+https://stackoverflow.com/questions/68775869/message-support-for-password-authentication-was-removed-please-use-a-personal
+
 ### 4. Realizar Pull Request desde GitHub
 Nunca hice ninguno de estos, en estos días vemos como se hace y lo actualizamos
