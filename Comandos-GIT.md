@@ -3,8 +3,8 @@ Respetar el Formato, o ver bien como queda, porque el Wiki no es muy amigable pa
 
 # Primer Pull del Proyecto y configurar el usuario
 ### En la carpeta donde se desea guardar
-* $ git init --> no se si es tan necesario
-* $ git clone https://github.com/alkemyTech/OT301-python
+* $ git init --> no se si es tan necesario [Esto es necesario si vamos a iniciar un nuevo repositorio desde nuestra computadora]
+* $ git clone https://github.com/alkemyTech/OT301-python  [Si lo que hacemos es "pullear" un repo ya existente, con este método ya nos crea las carpetas y nos deja las carpetas git (conexión) adentro]
 * $ git config --global user.name nombre_usuario
 * $ git config --global user.email mail_usuario
 
@@ -18,7 +18,8 @@ Respetar el Formato, o ver bien como queda, porque el Wiki no es muy amigable pa
 
 # Realizar una entrega del trabajo
 NO ESTOY TAN SEGURO SI DEBE SER ASI, PERO LO DEJO ACA PARA DEBATIRLO ENTRE TODOS
-### 1. Pasar archivo de Working Directory a Staying Area
+### 1. Pasar archivo de Working Directory a Staying Area 
+* [Ya parado en la rama sobre la que hemos hecho los cambios]
 * $ git add -p --> RECOMENDADO EN LOS VIDEOS presenta los cambios y permite agregar lo que quiero
 * $ git add nombre_archivo_1 nombre_archivo_2 --> pasa cambios de archivos nombrados
 * $ git add -A --> pasa cambios de todo
@@ -43,5 +44,5 @@ La rama "compare" es la que queremos mergear con la rama principal
 
 Se escribe la descripción deseada (con Fernando quedamos en poner el enunciado del ejercicio)
 
-### 5. Volver a "main" (Rama Principal)??
+### 5. Volver a "main" (Rama Principal)?? [No creo que sería como tal un paso, es una opción dependiendo si vamos a relizar mas tareas despues o no, pero que en ese caso debería ser crear una nueva rama, empezar el proceso de nuevo]
 Esto no estoy seguro, si alguno la tiene clara que comente, si no el lunes lo hablamos con Fernando el lunes
