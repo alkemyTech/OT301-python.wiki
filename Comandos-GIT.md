@@ -19,7 +19,6 @@ Respetar el Formato, o ver bien como queda, porque el Wiki no es muy amigable pa
 # Realizar una entrega del trabajo
 NO ESTOY TAN SEGURO SI DEBE SER ASI, PERO LO DEJO ACA PARA DEBATIRLO ENTRE TODOS
 ### 1. Pasar archivo de Working Directory a Staying Area 
-* [Ya parado en la rama sobre la que hemos hecho los cambios]
 * $ git add -p --> RECOMENDADO EN LOS VIDEOS presenta los cambios y permite agregar lo que quiero
 * $ git add nombre_archivo_1 nombre_archivo_2 --> pasa cambios de archivos nombrados
 * $ git add -A --> pasa cambios de todo
@@ -29,7 +28,8 @@ NO ESTOY TAN SEGURO SI DEBE SER ASI, PERO LO DEJO ACA PARA DEBATIRLO ENTRE TODOS
 * $ git commit -m "mensaje del commit"
 
 ### 3. Pasar archivo de Repositorio Local al Repositorio Local
-* $ git push origin OTXXX-XX
+* $ git push origin OTXXX-XX   [Si los cambios los hemos hecho en una rama]
+* $ git push oritin main       [Si los cambios lo vamos a pushear directamente sobre el repositorio principal]
 
 Nota: a mi tiró un error en la autentificación, encontré la solución en este link:
 
