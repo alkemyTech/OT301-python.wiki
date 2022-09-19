@@ -44,14 +44,16 @@ La rama "compare" es la que queremos mergear con la rama principal
 
 Se escribe la descripción deseada (con Fernando quedamos en poner el enunciado del ejercicio)
 
-### 5. Volver a "main" (Rama Principal)?? [No creo que sería como tal un paso, es una opción dependiendo si vamos a relizar mas tareas despues o no, pero que en ese caso debería ser crear una nueva rama, empezar el proceso de nuevo]
+### 5. Volver a "main" (Rama Principal)?? 
+[No creo que sería como tal un paso, es una opción dependiendo si vamos a relizar mas tareas despues o no, pero que en ese caso debería ser crear una nueva rama, empezar el proceso de nuevo]
 Esto no estoy seguro, si alguno la tiene clara que comente, si no el lunes lo hablamos con Fernando el lunes
 
-# Configurar la conexión al repositorio remoto (origin)   [Esto lo aporte Fer en un comentario]
+## Configurar la conexión al repositorio remoto (origin)
+[Esto lo aporte Fer en un comentario]
 
 Con los siguientes comando logre fijarme si existia y sobre que rama estaba parado:
-$git remote-v
-$git branch
+* $git remote-v
+* $git branch
 
 De no exisitr el remote "origin", lo agregue con:
 $git remote add origin <url del repo main>
