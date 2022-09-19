@@ -29,7 +29,7 @@ NO ESTOY TAN SEGURO SI DEBE SER ASI, PERO LO DEJO ACA PARA DEBATIRLO ENTRE TODOS
 
 ### 3. Pasar archivo de Repositorio Local al Repositorio Local
 * $ git push origin OTXXX-XX   [Si los cambios los hemos hecho en una rama]
-* $ git push oritin main       [Si los cambios lo vamos a pushear directamente sobre el repositorio principal]
+* $ git push origin main      ESTO NO SE DEBERÏA HACER [Si los cambios lo vamos a pushear directamente sobre el repositorio principal]
 
 Nota: a mi tiró un error en la autentificación, encontré la solución en este link:
 
