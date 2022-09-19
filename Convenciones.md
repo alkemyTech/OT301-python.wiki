@@ -9,7 +9,9 @@ EJ: universidad de Flores que pertence al grupo A seria GAUFlores
     Universidad Nacional de Río Cuarto del grupo F sería GFUNRioCuarto
 
 ### DAG ETL
-GrupoX_dag_etl.py
+Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_dag_elt.py" para diferenciar el dag realizado.
+
+EJ: GFUNRioCuarto_dag_etl.py
 
 # **Convención para nombrar carpetas**
 
