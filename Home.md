@@ -18,3 +18,4 @@ https://vimeo.com/750008704/9fff5c690b
 https://vimeo.com/750514925/7daea1282d
 
 ## Daily scrum del 20/09/2022
+https://vimeo.com/752113872/9dc1586670
