@@ -21,6 +21,8 @@ OT301-python
 
       -dags
 
+      -files
+
       -include
 
    -bigdata
