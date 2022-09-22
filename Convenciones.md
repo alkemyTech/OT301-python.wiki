@@ -32,5 +32,4 @@ OT301-python
       -libs
 
 # **Convencion para el nombre de la base de datos**
-El nombre de la base de datos se llamara 'alkemy_db' para poder configurarse en airflow
-![](https://ibb.co/mJJ9QJC)
+El nombre de la base de datos se llamara 'alkemy_db'
