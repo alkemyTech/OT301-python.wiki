@@ -33,3 +33,4 @@ OT301-python
 
 # **Convencion para el nombre de la base de datos**
 El nombre de la base de datos se llamara 'alkemy_db'
+![](a0dwg-culds (1).webp)
