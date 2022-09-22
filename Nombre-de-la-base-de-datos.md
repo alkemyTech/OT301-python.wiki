@@ -1,1 +1,0 @@
-La base de datos se llamara alkemy_db, para configurarse en airflow
