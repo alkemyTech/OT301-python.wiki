@@ -30,3 +30,5 @@ OT301-python
       -datasets
 
       -libs
+
+# **Convencion para el nombre de la base de datos
