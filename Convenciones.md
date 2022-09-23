@@ -9,7 +9,7 @@ EJ: universidad de Flores que pertence al grupo A seria GAUFlores
     Universidad Nacional de Río Cuarto del grupo F sería GFUNRioCuarto
 
 ### DAG ETL
-Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_dag_elt.py" para diferenciar el dag realizado.
+Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_dag_elt.py" para diferenciar de otros csv.
 
 EJ: GFUNRioCuarto_dag_etl.py
 
