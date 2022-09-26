@@ -22,6 +22,8 @@ OT301-python
       -dags
 
       -datasets
+      
+      -files
 
       -include
 
