@@ -42,3 +42,8 @@ El nombre de la base de datos se llamara 'alkemy_db'
 Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_select.csv" para diferenciar el dag realizado.
 
 EJ: GFUNRioCuarto_select.csv
+
+### txt generados
+Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_process.txt" para diferenciar el dag realizado.
+
+EJ: GFUNRioCuarto_process.txt
