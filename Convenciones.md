@@ -19,6 +19,8 @@ OT301-python
 
    -airflow
 
+      -assets
+
       -dags
 
       -datasets
