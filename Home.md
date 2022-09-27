@@ -22,3 +22,6 @@ https://vimeo.com/752113872/9dc1586670
 
 ## Planning Sprint 2 del 21/09/2022
 https://vimeo.com/752281314/df7a5a3dd3
+
+## Daily scrum del 26/09/2022
+https://vimeo.com/754259748/0fe2c5124b
