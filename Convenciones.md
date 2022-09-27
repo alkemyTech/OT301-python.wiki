@@ -36,7 +36,12 @@ OT301-python
       -libs
 
 # **Convencion para el nombre de la base de datos**
-El nombre de la base de datos se llamara 'alkemy_db'
+
+### conexion con base de datos
+se llamara 'alkemy_db'
+
+### conexion para S3
+se llamara 'aws_s3_bucket'
 
 ### csv generados
 Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_select.csv" para diferenciar el dag realizado.
