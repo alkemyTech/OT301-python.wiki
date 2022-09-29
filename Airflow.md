@@ -20,3 +20,9 @@ https://hevodata.com/learn/airflow-hooks/
 https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/index.html
 # Documentacion de amazon s3 en airflow
 https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/_api/airflow/providers/amazon/aws/hooks/s3/index.html
+
+# Airflow Dynamic DAGs: The powerful way with Jinja and YAML
+https://www.youtube.com/watch?v=HuMgMTHrkn4&ab_channel=DatawithMarc
+
+# Dynamically Generating DAGs in Airflow
+https://www.astronomer.io/guides/dynamically-generating-dags/
