@@ -62,6 +62,6 @@ EJ: GFUNRioCuarto_process.txt
 
 ### Archivos GAGs Dinamicos
 dentro de la carpeta plugins se ubicarán los siguientes archivos:
-* config_GXNombreUniversidad.xaml
+* config_GXNombreUniversidad.yaml
 * generador_GX.py
 * template_GX.jinja2
