@@ -28,3 +28,6 @@ https://vimeo.com/754259748/0fe2c5124b
 
 ## Daily scrum del 27/09/2022
 https://vimeo.com/754467841/b3c812116a
+
+## Planning del 29/09/2022
+https://vimeo.com/755342770/b7393f93c7
