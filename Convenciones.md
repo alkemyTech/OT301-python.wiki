@@ -9,9 +9,14 @@ EJ: universidad de Flores que pertence al grupo A seria GAUFlores
     Universidad Nacional de Río Cuarto del grupo F sería GFUNRioCuarto
 
 ### DAG ETL
-Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_dag_elt.py" para diferenciar de otros csv.
+Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_dag_elt.py" para diferenciar de archivos.
 
 EJ: GFUNRioCuarto_dag_etl.py
+
+### DAGs generados dinámicamente
+Se mantendrá la estructura anterior pero se agregará al principio dos DD para referenciar que es un Dag Dinamico
+
+EJ: DD_GFUNRioCuarto_dag_etl.py
 
 # **Convención para nombrar carpetas**
 
@@ -28,6 +33,8 @@ OT301-python
       -files
 
       -include
+
+      -plugins
 
    -bigdata
 
@@ -52,3 +59,9 @@ EJ: GFUNRioCuarto_select.csv
 Se colocará grupo-letra-siglas de la universidad y localidad, seguido por "_process.txt" para diferenciar el dag realizado.
 
 EJ: GFUNRioCuarto_process.txt
+
+### Archivos GAGs Dinamicos
+dentro de la carpeta plugins se ubicarán los siguientes archivos:
+* config_GUXNombreUniversidad.xaml
+* generador_GUX.py
+* template_GUX.jinja2
