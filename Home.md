@@ -34,3 +34,6 @@ https://vimeo.com/755342770/b7393f93c77
 
 ## Daily scrunm del 03/10/2022
 https://vimeo.com/756748706/b9bdd7df0d
+
+## Planning Sprint 4 del 05/10/2022
+https://vimeo.com/757367529/09b1af64fa
