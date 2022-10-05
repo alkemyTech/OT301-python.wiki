@@ -11,8 +11,5 @@ https://drive.google.com/drive/u/0/folders/1Ki3vcqjVjZMcfE1Xj10akQRDhRQONwRC
 https://book.pythontips.com/en/latest/map_filter.html
 
 
-## Concepto MapReduce
-https://youtu.be/3godmAmorfA
-
 ### Ejemplo MapReduce
 https://youtu.be/PAAwR4eRuBY
