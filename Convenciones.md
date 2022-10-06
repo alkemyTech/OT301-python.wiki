@@ -42,6 +42,10 @@ OT301-python
 
       -libs
 
+      -notebooks
+
+      -outputs
+
 # **Convencion para el nombre de la base de datos**
 
 ### conexion con base de datos
