@@ -40,3 +40,6 @@ https://vimeo.com/757367529/09b1af64fa
 
 ## Daily scrunm del 11/10/2022
 https://vimeo.com/759354280/8b3c2890d1
+
+## Daily scrum del 12/10/2022
+https://vimeo.com/759636746/c3b3b87089
