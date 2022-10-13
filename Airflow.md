@@ -25,4 +25,5 @@ https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/_api/airf
 https://www.youtube.com/watch?v=HuMgMTHrkn4&ab_channel=DatawithMarc
 
 # Dynamically Generating DAGs in Airflow
-https://www.astronomer.io/guides/dynamically-generating-dags/
+Airflow Dynamic DAGs: The powerful way with Jinja and YAML
+https://youtu.be/HuMgMTHrkn4
