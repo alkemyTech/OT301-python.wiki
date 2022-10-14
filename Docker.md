@@ -7,7 +7,7 @@ https://docs.docker.com/get-docker/
 https://youtu.be/4Dko5W96WHg
 
 ## Hadoop con Docker (en Windows)
-- 19/09/22: Les paso a dejar todos los pasos que tuve que hacer para lograr la instalación de Docker en Windows, y posteriormente hacer funcionar Hadoop.
+Les paso a dejar todos los pasos que tuve que hacer para lograr la instalación de Docker en Windows, y posteriormente hacer funcionar Hadoop.
 ### Docker
 - Usé la misma VM de Ubuntu que usamos para airflow
 - Me aseguré de estar usando WSL 2
