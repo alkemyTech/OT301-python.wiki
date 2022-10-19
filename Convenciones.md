@@ -46,6 +46,8 @@ OT301-python
 
       -outputs
 
+      -hadoopApellido
+
 # **Convencion para el nombre de la base de datos**
 
 ### conexion con base de datos
