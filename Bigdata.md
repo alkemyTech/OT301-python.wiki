@@ -44,5 +44,5 @@ https://medium.com/geekculture/mapreduce-with-python-5d12a772d5b3
 
 https://aprenderbigdata.com/comandos-hdfs/
 
-## Hadoop Python MapReduce Tutorial for Beginners
+## Otro blod interesante - Hadoop Python MapReduce Tutorial for Beginners
 https://blog.matthewrathbone.com/2013/11/17/python-map-reduce-on-hadoop-a-beginners-tutorial.html
